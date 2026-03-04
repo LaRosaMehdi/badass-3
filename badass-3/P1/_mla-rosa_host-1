@@ -1,0 +1,7 @@
+FROM alpine:latest
+
+# Installer les outils réseau nécessaires
+RUN apk add --no-cache iproute2 bridge-utils iputils bash
+
+# Définir bash comme shell par défaut
+CMD ["/bin/bash"]

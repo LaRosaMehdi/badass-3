@@ -1,0 +1,569 @@
+{
+    "auto_close": false,
+    "auto_open": false,
+    "auto_start": false,
+    "drawing_grid_size": 25,
+    "grid_size": 75,
+    "name": "P3-1",
+    "project_id": "e9090ce0-a790-4268-9e12-5f50dd93d8e8",
+    "revision": 9,
+    "scene_height": 1000,
+    "scene_width": 2000,
+    "show_grid": false,
+    "show_interface_labels": true,
+    "show_layers": false,
+    "snap_to_grid": false,
+    "supplier": null,
+    "topology": {
+        "computes": [],
+        "drawings": [
+            {
+                "drawing_id": "0313df80-e360-4fc0-875a-6e8633a4175d",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"719.0\" height=\"404.0\"><ellipse cx=\"359\" rx=\"360\" cy=\"202\" ry=\"202\" fill=\"#ffffff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#ff0000\" /></svg>",
+                "x": -308,
+                "y": -235,
+                "z": 0
+            },
+            {
+                "drawing_id": "dacf32d9-315a-4967-9913-5859b1bb738b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"640\" height=\"197\"><rect width=\"640\" height=\"197\" fill=\"#ffffff\" fill-opacity=\"1.0\" stroke-width=\"2\" stroke=\"#55aaff\" /></svg>",
+                "x": -272,
+                "y": -75,
+                "z": 0
+            },
+            {
+                "drawing_id": "3c0305fd-6974-4d87-8e7c-ca0e13dca20b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"42\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">Leafs</text></svg>",
+                "x": -268,
+                "y": -72,
+                "z": 2
+            },
+            {
+                "drawing_id": "68bd81f5-a65e-4f2f-b5b0-8664b83a4340",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"63\" height=\"44\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#000000\" fill-opacity=\"1.0\">   OSPF\nLo + BGP</text></svg>",
+                "x": 328,
+                "y": -213,
+                "z": 2
+            }
+        ],
+        "links": [
+            {
+                "filters": {},
+                "link_id": "87db851c-e5ce-4b9f-a8c9-cdbe96d0da0c",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 62,
+                            "y": -19
+                        },
+                        "node_id": "48b8a28a-2645-416b-b644-a1351aa1648f",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 9,
+                            "y": 69
+                        },
+                        "node_id": "fc671e7f-a7fb-42db-9f00-153aec158601",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "0ef5cb92-247b-48a4-be40-1a414ce6908f",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": -12,
+                            "y": 76
+                        },
+                        "node_id": "2e5e9bc2-5a88-49c7-bc29-e15c0bb66060",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 40,
+                            "y": -25
+                        },
+                        "node_id": "8dd622db-bd10-47ee-ad3f-de3d53f635c2",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "8672c112-f5c3-4853-a7ab-174f98b5a1db",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": -45,
+                            "y": 48
+                        },
+                        "node_id": "e91c7e59-9d18-4ee4-a7b2-678a130698e9",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 53,
+                            "y": 4
+                        },
+                        "node_id": "fc671e7f-a7fb-42db-9f00-153aec158601",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "c7f072fe-3f29-4379-9585-5e649fe9517e",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 25,
+                            "y": 72
+                        },
+                        "node_id": "e91c7e59-9d18-4ee4-a7b2-678a130698e9",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e1",
+                            "x": 39,
+                            "y": -25
+                        },
+                        "node_id": "2e5e9bc2-5a88-49c7-bc29-e15c0bb66060",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "c91d6d78-8f7b-446d-b4f2-a6e790dcfb40",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 2,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e2",
+                            "x": 68,
+                            "y": 44
+                        },
+                        "node_id": "e91c7e59-9d18-4ee4-a7b2-678a130698e9",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 1,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e2",
+                            "x": -35,
+                            "y": 7
+                        },
+                        "node_id": "c9a26d61-858c-4aa5-bcb9-ecf4425765fb",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            },
+            {
+                "filters": {},
+                "link_id": "babd0aae-720f-4da4-a315-8854eff11516",
+                "link_style": {},
+                "nodes": [
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": 10,
+                            "y": 74
+                        },
+                        "node_id": "c9a26d61-858c-4aa5-bcb9-ecf4425765fb",
+                        "port_number": 0
+                    },
+                    {
+                        "adapter_number": 0,
+                        "label": {
+                            "rotation": 0,
+                            "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                            "text": "e0",
+                            "x": -31,
+                            "y": -16
+                        },
+                        "node_id": "398cf5bb-dd68-41d3-bb42-36ebc01d915b",
+                        "port_number": 0
+                    }
+                ],
+                "suspend": false
+            }
+        ],
+        "nodes": [
+            {
+                "compute_id": "local",
+                "console": 5000,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 66,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "_mlarosa-1",
+                    "x": -18,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "_mlarosa-1",
+                "node_id": "e91c7e59-9d18-4ee4-a7b2-678a130698e9",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 3,
+                    "aux": 5001,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "e4402ff632bdc12e0c843c8fed0cce5cdd425efd879a3366867f3c4d40c2041b",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "routeur_mla-rosa:latest",
+                    "mac_address": "02:42:cf:f7:60:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/classic/route_switch_processor.svg",
+                "template_id": "9a48313c-7637-4815-85ae-5784c18d2ff9",
+                "width": 51,
+                "x": 14,
+                "y": -198,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5002,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 66,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "_fbardeau-2",
+                    "x": -16,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "_fbardeau-2",
+                "node_id": "fc671e7f-a7fb-42db-9f00-153aec158601",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5003,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "3e764a47cca32f744fe50850f8eb46e81f6c0d7ba31c19b093997f18b0429793",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "routeur_mla-rosa:latest",
+                    "mac_address": "02:42:c0:fa:b5:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/classic/route_switch_processor.svg",
+                "template_id": "9a48313c-7637-4815-85ae-5784c18d2ff9",
+                "width": 51,
+                "x": -185,
+                "y": 10,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5018,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 66,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "_fbardeau-3",
+                    "x": -16,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "_fbardeau-3",
+                "node_id": "2e5e9bc2-5a88-49c7-bc29-e15c0bb66060",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5019,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "53b763c52b1c4c0a4781f31f87ab13c3b9582a7323d3dde8e874651c02acc933",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "routeur_mla-rosa:latest",
+                    "mac_address": "02:42:ee:34:6d:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/classic/route_switch_processor.svg",
+                "template_id": "9a48313c-7637-4815-85ae-5784c18d2ff9",
+                "width": 51,
+                "x": 17,
+                "y": 18,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5020,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [
+                    {
+                        "adapter_number": 1,
+                        "port_name": "eth2"
+                    }
+                ],
+                "first_port_name": null,
+                "height": 66,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "_mlarosa-4",
+                    "x": -18,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "_mlarosa-4",
+                "node_id": "c9a26d61-858c-4aa5-bcb9-ecf4425765fb",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 2,
+                    "aux": 5021,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "56d1822b6a726ee023d291019682c37b46322109c52fc3c96d8afd7b77f900d4",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "routeur_mla-rosa:latest",
+                    "mac_address": "02:42:4b:1b:8b:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/classic/route_switch_processor.svg",
+                "template_id": "9a48313c-7637-4815-85ae-5784c18d2ff9",
+                "width": 51,
+                "x": 231,
+                "y": 8,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5022,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [
+                    {
+                        "adapter_number": 0,
+                        "port_name": "eth1"
+                    }
+                ],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "host_mlarosa-1",
+                    "x": -27,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "host_mlarosa-1",
+                "node_id": "48b8a28a-2645-416b-b644-a1351aa1648f",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5023,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "a8a310f93cfc97d03409964501c6ce2eda0a82561cb389ce031ae96436445fcd",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "host_mla-rosa:latest",
+                    "mac_address": "02:42:94:8b:17:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "140dcc8a-aa0d-42ad-b756-076835a7087b",
+                "width": 65,
+                "x": -270,
+                "y": 198,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5024,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "host_fbardeau-2",
+                    "x": -23,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "host_fbardeau-2",
+                "node_id": "8dd622db-bd10-47ee-ad3f-de3d53f635c2",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5025,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "921ada3cb2ce441441193081e357a249ed97aa3ff61e95772d9571327b17da85",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "host_mla-rosa:latest",
+                    "mac_address": "02:42:37:8b:1d:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "140dcc8a-aa0d-42ad-b756-076835a7087b",
+                "width": 65,
+                "x": 14,
+                "y": 198,
+                "z": 1
+            },
+            {
+                "compute_id": "local",
+                "console": 5026,
+                "console_auto_start": false,
+                "console_type": "telnet",
+                "custom_adapters": [],
+                "first_port_name": null,
+                "height": 59,
+                "label": {
+                    "rotation": 0,
+                    "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
+                    "text": "host_mlarosa-3",
+                    "x": -27,
+                    "y": -25
+                },
+                "locked": false,
+                "name": "host_mlarosa-3",
+                "node_id": "398cf5bb-dd68-41d3-bb42-36ebc01d915b",
+                "node_type": "docker",
+                "port_name_format": "Ethernet{0}",
+                "port_segment_size": 0,
+                "properties": {
+                    "adapters": 1,
+                    "aux": 5027,
+                    "console_http_path": "/",
+                    "console_http_port": 80,
+                    "console_resolution": "1024x768",
+                    "container_id": "8afb3deba34295b1c2b0c6b96e125f4486f88e4e13407d448e009a96a6f5644b",
+                    "environment": "",
+                    "extra_hosts": "",
+                    "extra_volumes": [],
+                    "image": "host_mla-rosa:latest",
+                    "mac_address": "02:42:0e:87:28:00",
+                    "start_command": null,
+                    "usage": ""
+                },
+                "symbol": ":/symbols/docker_guest.svg",
+                "template_id": "140dcc8a-aa0d-42ad-b756-076835a7087b",
+                "width": 65,
+                "x": 312,
+                "y": 202,
+                "z": 1
+            }
+        ]
+    },
+    "type": "topology",
+    "variables": null,
+    "version": "2.2.56.1",
+    "zoom": 99
+}
